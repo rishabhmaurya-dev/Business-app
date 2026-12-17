@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Vanguard Web Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Vanguard<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" class="btn btn-primary">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Our Services</h1>
+        <p>Filter by category to see how we can help your business online.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <button class="filter-btn active" data-category="all" type="button">All</button>
+          <button class="filter-btn" data-category="web" type="button">Web Development</button>
+          <button class="filter-btn" data-category="design" type="button">UI / UX</button>
+          <button class="filter-btn" data-category="maintenance" type="button">Maintenance</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card service-card" data-category="web">
+            <span class="tag">Web Development</span>
+            <h3>Company Websites</h3>
+            <p>Multi-page responsive websites built with semantic HTML, CSS, and clean JavaScript for fast loading.</p>
+          </article>
+
+          <article class="card service-card" data-category="web">
+            <span class="tag">Web Development</span>
+            <h3>Landing Pages</h3>
+            <p>Focused single-page sites tailored for product launches, campaigns, and lead generation.</p>
+          </article>
+
+          <article class="card service-card" data-category="design">
+            <span class="tag">UI / UX</span>
+            <h3>Website Redesigns</h3>
+            <p>Modernizing outdated layouts to improve readability, mobile usability, and clear call-to-actions.</p>
+          </article>
+
+          <article class="card service-card" data-category="design">
+            <span class="tag">UI / UX</span>
+            <h3>Mobile Optimization</h3>
+            <p>Fixing layout breaks, navigation issues, and tap targets across phones and tablets.</p>
+          </article>
+
+          <article class="card service-card" data-category="maintenance">
+            <span class="tag">Maintenance</span>
+            <h3>Speed &amp; SEO Basics</h3>
+            <p>Image optimization, clean metadata, and Core Web Vitals checks to help pages load quickly.</p>
+          </article>
+
+          <article class="card service-card" data-category="maintenance">
+            <span class="tag">Maintenance</span>
+            <h3>Ongoing Updates</h3>
+            <p>Monthly content updates, minor feature additions, and hosting/deployment support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Vanguard Web Studio. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
